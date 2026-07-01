@@ -1,0 +1,239 @@
+.qrpass-container {
+  padding: 32px;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.qrpass-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  padding: 40px 32px;
+  border: 1px solid #f3f4f6;
+}
+
+.qrpass-title {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin: 0 0 4px 0;
+}
+
+.qrpass-subtitle {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0 0 28px 0;
+}
+
+.qr-wrapper {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  display: inline-block;
+  border: 2px dashed #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.booking-details {
+  text-align: left;
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 0.9rem;
+}
+
+.detail-row + .detail-row {
+  border-top: 1px solid #e5e7eb;
+}
+
+.detail-label {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.detail-value {
+  color: #1a1a2e;
+  font-weight: 600;
+}
+
+/* Countdown Timer */
+.countdown-section {
+  margin-bottom: 28px;
+}
+
+.countdown-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.countdown-timer {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 12px 20px;
+  display: inline-block;
+}
+
+.countdown-timer.expiring {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #92400e;
+}
+
+.countdown-timer.expired {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #dc2626;
+}
+
+/* Buttons */
+.qrpass-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.download-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.download-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.navigate-slot-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.navigate-slot-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.cancel-button {
+  width: 100%;
+  padding: 14px;
+  background: #ffffff;
+  color: #dc2626;
+  border: 1.5px solid #fecaca;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cancel-button:hover {
+  background: #fef2f2;
+}
+
+/* Confirmation Dialog Overlay */
+.confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.confirm-dialog {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-dialog h3 {
+  margin: 0 0 8px 0;
+  color: #1a1a2e;
+}
+
+.confirm-dialog p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0 0 24px 0;
+}
+
+.confirm-dialog-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.dialog-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.dialog-btn.keep {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.dialog-btn.keep:hover {
+  background: #e5e7eb;
+}
+
+.dialog-btn.cancel-confirm {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.dialog-btn.cancel-confirm:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .qrpass-container {
+    padding: 20px;
+  }
+
+  .qrpass-card {
+    padding: 28px 20px;
+  }
+}

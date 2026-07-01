@@ -1,0 +1,360 @@
+.waitlist-container {
+  padding: 32px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.waitlist-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  padding: 40px 32px;
+  border: 1px solid #f3f4f6;
+  text-align: center;
+}
+
+.waitlist-title {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin: 0 0 16px 0;
+}
+
+.waitlist-zone-info {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.zone-badge,
+.floor-badge {
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #f3f4f6;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+/* Position Display */
+.position-display {
+  margin-bottom: 28px;
+}
+
+.position-number {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #667eea;
+  line-height: 1;
+}
+
+.position-label {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin: 8px 0 0 0;
+}
+
+/* Progress Bar */
+.waitlist-progress-section {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.waitlist-progress-bar {
+  height: 8px;
+  background: #f3f4f6;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.waitlist-progress-fill {
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 4px;
+  transition: width 0.5s;
+}
+
+/* Wait Estimate */
+.wait-estimate {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #f9fafb;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.estimate-icon {
+  font-size: 1.5rem;
+}
+
+.estimate-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.estimate-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 2px 0 0 0;
+}
+
+/* Info */
+.waitlist-info {
+  background: #eef2ff;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+}
+
+.waitlist-info p {
+  font-size: 0.85rem;
+  color: #4338ca;
+  margin: 0;
+}
+
+/* Cancel Waitlist */
+.cancel-waitlist-btn {
+  width: 100%;
+  padding: 14px;
+  background: #ffffff;
+  color: #dc2626;
+  border: 1.5px solid #fecaca;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cancel-waitlist-btn:hover {
+  background: #fef2f2;
+}
+
+/* Offer Section */
+.offer-section {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.offer-alert {
+  margin-bottom: 24px;
+}
+
+.offer-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.offer-alert h2 {
+  color: #065f46;
+  margin: 0 0 4px 0;
+}
+
+.offer-alert p {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.offer-countdown {
+  margin-bottom: 16px;
+}
+
+.offer-countdown .countdown-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.offer-timer {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #065f46;
+  background: #ecfdf5;
+  border: 2px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 12px 24px;
+  display: inline-block;
+}
+
+.offer-timer.timer-urgent {
+  color: #dc2626;
+  background: #fef2f2;
+  border-color: #fecaca;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.offer-progress {
+  height: 6px;
+  background: #f3f4f6;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.offer-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #34d399);
+  border-radius: 3px;
+  transition: width 1s linear;
+}
+
+.confirm-booking-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  margin-bottom: 12px;
+}
+
+.confirm-booking-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.decline-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  color: #6b7280;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.decline-btn:hover {
+  color: #dc2626;
+}
+
+/* Success Card */
+.success-card {
+  padding: 60px 32px;
+}
+
+.success-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.success-card h2 {
+  color: #065f46;
+  margin: 0 0 8px 0;
+}
+
+.success-card p {
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Dialog reuse */
+.confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.confirm-dialog {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-dialog h3 {
+  margin: 0 0 8px 0;
+  color: #1a1a2e;
+}
+
+.confirm-dialog p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0 0 24px 0;
+}
+
+.confirm-dialog-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.dialog-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.dialog-btn.keep {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.dialog-btn.keep:hover {
+  background: #e5e7eb;
+}
+
+.dialog-btn.cancel-confirm {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.dialog-btn.cancel-confirm:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .waitlist-container {
+    padding: 20px;
+  }
+
+  .waitlist-card {
+    padding: 28px 20px;
+  }
+
+  .position-number {
+    font-size: 3rem;
+  }
+}

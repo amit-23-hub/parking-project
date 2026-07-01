@@ -1,0 +1,248 @@
+.help-container {
+  padding: 32px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.help-header {
+  margin-bottom: 24px;
+}
+
+.help-header h1 {
+  font-size: 1.75rem;
+  color: #1a1a2e;
+  margin: 0 0 4px 0;
+}
+
+.help-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Active Booking Card */
+.active-booking-card {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.active-booking-card h3 {
+  font-size: 0.9rem;
+  color: #4338ca;
+  margin: 0 0 12px 0;
+}
+
+.booking-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.info-item {
+  text-align: center;
+}
+
+.info-label {
+  display: block;
+  font-size: 0.7rem;
+  color: #6366f1;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.info-value {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin-top: 2px;
+}
+
+/* Help Form */
+.help-form-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f3f4f6;
+  margin-bottom: 24px;
+}
+
+.help-form-section h2 {
+  font-size: 1.1rem;
+  color: #1a1a2e;
+  margin: 0 0 18px 0;
+}
+
+.help-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.help-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.help-form label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.help-form select,
+.help-form textarea {
+  padding: 12px 14px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #ffffff;
+}
+
+.help-form select:focus,
+.help-form textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+.help-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.help-submit-btn {
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  align-self: flex-start;
+}
+
+.help-submit-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.3);
+}
+
+.help-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.help-success {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.help-success p {
+  margin: 4px 0;
+  color: #065f46;
+  font-size: 0.9rem;
+}
+
+.ref-number {
+  font-size: 0.85rem;
+  color: #374151;
+}
+
+/* Previous Requests */
+.previous-requests {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f3f4f6;
+}
+
+.previous-requests h2 {
+  font-size: 1.1rem;
+  color: #1a1a2e;
+  margin: 0 0 16px 0;
+}
+
+.requests-table-wrap {
+  overflow-x: auto;
+}
+
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.requests-table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.requests-table td {
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  color: #374151;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.ref-cell {
+  font-weight: 600;
+  font-family: monospace;
+}
+
+.req-status {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.req-status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.req-status.in-progress {
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+.req-status.resolved {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+@media (max-width: 768px) {
+  .help-container {
+    padding: 20px;
+  }
+
+  .booking-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,218 @@
+.history-container {
+  padding: 32px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.history-header {
+  margin-bottom: 28px;
+}
+
+.history-header h1 {
+  font-size: 1.75rem;
+  color: #1a1a2e;
+  margin: 0 0 4px 0;
+}
+
+.history-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.history-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f3f4f6;
+  transition: box-shadow 0.2s;
+}
+
+.history-card:hover {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.history-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.history-zone h3 {
+  font-size: 1.1rem;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.history-slot {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.history-status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.status-green {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.status-yellow {
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.status-red {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.history-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.history-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+.detail-icon {
+  font-size: 0.9rem;
+}
+
+.history-amount {
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.history-card-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.action-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.view-btn {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.view-btn:hover {
+  background: #e0e7ff;
+}
+
+.cancel-btn {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.cancel-btn:hover {
+  background: #fee2e2;
+}
+
+/* Cancel dialog - reuse styles from QRPass */
+.confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.confirm-dialog {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-dialog h3 {
+  margin: 0 0 8px 0;
+  color: #1a1a2e;
+}
+
+.confirm-dialog p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0 0 24px 0;
+}
+
+.confirm-dialog-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.dialog-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.dialog-btn.keep {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.dialog-btn.keep:hover {
+  background: #e5e7eb;
+}
+
+.dialog-btn.cancel-confirm {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.dialog-btn.cancel-confirm:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .history-container {
+    padding: 20px;
+  }
+
+  .history-details {
+    grid-template-columns: 1fr;
+  }
+}

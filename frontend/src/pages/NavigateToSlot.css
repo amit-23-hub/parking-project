@@ -1,0 +1,364 @@
+.navigate-container {
+  padding: 32px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.navigate-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.navigate-header h1 {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin: 0 0 12px 0;
+}
+
+.slot-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.breadcrumb-item {
+  background: #f3f4f6;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.breadcrumb-item.highlight {
+  background: #10b981;
+  color: #ffffff;
+}
+
+.breadcrumb-arrow {
+  color: #9ca3af;
+  font-size: 1.2rem;
+}
+
+.walk-time {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 8px 0 0 0;
+}
+
+.google-maps-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 12px 24px;
+  background: #4285f4;
+  color: #ffffff;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.google-maps-btn:hover {
+  background: #3367d6;
+  transform: translateY(-1px);
+}
+
+/* Parking Map */
+.parking-map-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f3f4f6;
+  margin-bottom: 24px;
+}
+
+.map-legend {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+.legend-swatch.available { background: #d1fae5; border: 1px solid #6ee7b7; }
+.legend-swatch.occupied { background: #fecaca; border: 1px solid #f87171; }
+.legend-swatch.user-slot { background: #10b981; border: 1px solid #059669; }
+.legend-swatch.lane { background: #e5e7eb; border: 1px solid #d1d5db; }
+
+.parking-map {
+  position: relative;
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.nav-path-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.nav-path-line {
+  animation: dashMove 2s linear infinite;
+}
+
+@keyframes dashMove {
+  to { stroke-dashoffset: -26; }
+}
+
+.landmark {
+  position: absolute;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: #1a1a2e;
+  color: #fff;
+  z-index: 3;
+}
+
+.entry-gate { bottom: 8px; left: 8px; }
+.exit-gate { top: 8px; right: 8px; }
+
+.parking-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.parking-row {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 3px;
+}
+
+.row-label {
+  width: 20px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6b7280;
+  text-align: center;
+}
+
+.parking-cell {
+  width: 34px;
+  height: 28px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  transition: all 0.3s;
+}
+
+.cell-lane {
+  background: #e5e7eb;
+}
+
+.cell-available {
+  background: #d1fae5;
+  border: 1px solid #a7f3d0;
+}
+
+.cell-occupied {
+  background: #fecaca;
+  border: 1px solid #fca5a5;
+}
+
+.cell-user {
+  background: #10b981;
+  border: 2px solid #059669;
+  animation: pulseSlot 1.5s infinite;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.5);
+}
+
+@keyframes pulseSlot {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 8px rgba(16, 185, 129, 0.5); }
+  50% { transform: scale(1.1); box-shadow: 0 0 16px rgba(16, 185, 129, 0.8); }
+}
+
+.user-slot-marker {
+  font-size: 0.8rem;
+}
+
+.occupied-marker {
+  font-size: 0.65rem;
+  opacity: 0.5;
+}
+
+.available-marker {
+  color: #6ee7b7;
+  font-weight: 700;
+}
+
+.direction-arrows {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.map-landmarks {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: #4b5563;
+}
+
+/* Directions */
+.directions-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f3f4f6;
+  margin-bottom: 24px;
+}
+
+.directions-section h2 {
+  font-size: 1.1rem;
+  color: #1a1a2e;
+  margin: 0 0 16px 0;
+}
+
+.directions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.direction-step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1.5px solid #e5e7eb;
+  transition: all 0.3s;
+}
+
+.direction-step.active {
+  background: #eef2ff;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+.direction-step.completed {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+}
+
+.step-number {
+  font-size: 1.5rem;
+}
+
+.step-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.step-label {
+  font-size: 0.7rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.step-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.step-check {
+  font-size: 1.2rem;
+  color: #10b981;
+  font-weight: 700;
+}
+
+/* Start Navigation Button */
+.start-nav-btn {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.start-nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+}
+
+.nav-active-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  background: #eef2ff;
+  border-radius: 12px;
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.pulse-dot {
+  width: 10px;
+  height: 10px;
+  background: #4f46e5;
+  border-radius: 50%;
+  animation: pulseDot 1s infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.4); }
+}
+
+@media (max-width: 600px) {
+  .navigate-container {
+    padding: 20px;
+  }
+
+  .parking-cell {
+    width: 24px;
+    height: 22px;
+  }
+
+  .slot-breadcrumb {
+    flex-wrap: wrap;
+  }
+}
